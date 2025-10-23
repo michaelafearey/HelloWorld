@@ -1,0 +1,14 @@
+/Users/michaelamayfearey/Desktop/repos/HelloWorld/HelloWorld/bin/Debug/net9.0/HelloWorld
+/Users/michaelamayfearey/Desktop/repos/HelloWorld/HelloWorld/bin/Debug/net9.0/HelloWorld.deps.json
+/Users/michaelamayfearey/Desktop/repos/HelloWorld/HelloWorld/bin/Debug/net9.0/HelloWorld.runtimeconfig.json
+/Users/michaelamayfearey/Desktop/repos/HelloWorld/HelloWorld/bin/Debug/net9.0/HelloWorld.dll
+/Users/michaelamayfearey/Desktop/repos/HelloWorld/HelloWorld/bin/Debug/net9.0/HelloWorld.pdb
+/Users/michaelamayfearey/Desktop/repos/HelloWorld/HelloWorld/obj/Debug/net9.0/HelloWorld.GeneratedMSBuildEditorConfig.editorconfig
+/Users/michaelamayfearey/Desktop/repos/HelloWorld/HelloWorld/obj/Debug/net9.0/HelloWorld.AssemblyInfoInputs.cache
+/Users/michaelamayfearey/Desktop/repos/HelloWorld/HelloWorld/obj/Debug/net9.0/HelloWorld.AssemblyInfo.cs
+/Users/michaelamayfearey/Desktop/repos/HelloWorld/HelloWorld/obj/Debug/net9.0/HelloWorld.csproj.CoreCompileInputs.cache
+/Users/michaelamayfearey/Desktop/repos/HelloWorld/HelloWorld/obj/Debug/net9.0/HelloWorld.dll
+/Users/michaelamayfearey/Desktop/repos/HelloWorld/HelloWorld/obj/Debug/net9.0/refint/HelloWorld.dll
+/Users/michaelamayfearey/Desktop/repos/HelloWorld/HelloWorld/obj/Debug/net9.0/HelloWorld.pdb
+/Users/michaelamayfearey/Desktop/repos/HelloWorld/HelloWorld/obj/Debug/net9.0/HelloWorld.genruntimeconfig.cache
+/Users/michaelamayfearey/Desktop/repos/HelloWorld/HelloWorld/obj/Debug/net9.0/ref/HelloWorld.dll
